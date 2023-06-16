@@ -7,6 +7,7 @@ Welcome to the mev-mantis wiki!
 Barter system → specie then fiat → capital markets scaled, **arbitragers were born**.
 
 [Ethereum is a dark forest.](https://www.paradigm.xyz/2020/08/ethereum-is-a-dark-forest)
+
 “The [mempool](https://ethereum.org/en/developers/docs/transactions/#transaction-lifecycle) sets the stage for an adversarial game, MEV, played by **rational** economic actors.”
 
 💡 MEV: **maximum value that can be extracted from block 
