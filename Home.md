@@ -20,3 +20,7 @@ Barter system → specie then fiat → capital markets scaled, **arbitragers wer
 
 [A no-nonsense guide to environment variables in Go.](https://levelup.gitconnected.com/a-no-nonsense-guide-to-environment-variables-in-go-55d7661f09b0)
 
+
+`getBalance()`
+
+[Consuming a RESTful API with Go.](https://tutorialedge.net/golang/consuming-restful-api-with-go/)
