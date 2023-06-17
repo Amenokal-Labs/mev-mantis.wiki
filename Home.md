@@ -3,7 +3,7 @@ Welcome to the mev-mantis wiki!
 # An introduction to MEV on Ethereum
 
 ## What is MEV?
-
+[i'M NeW tO mEv.](https://mteam88.github.io/posts/im-new-to-mev/#i-want-to-make-an-mev-bot-where-do-i-start)
 Barter system → specie then fiat → capital markets scaled, **arbitragers were born**.
 
 [Ethereum is a dark forest.](https://www.paradigm.xyz/2020/08/ethereum-is-a-dark-forest)
@@ -13,5 +13,6 @@ Barter system → specie then fiat → capital markets scaled, **arbitragers wer
 💡 MEV refers to maximum value that can be extracted from a block.
 
 # Golang references:
+[Ethereum Development with Go.](https://goethereumbook.org/en/)
 [A no-nonsense guide to environment variables in Go.](https://levelup.gitconnected.com/a-no-nonsense-guide-to-environment-variables-in-go-55d7661f09b0)
 
