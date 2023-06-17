@@ -24,3 +24,7 @@ Barter system → specie then fiat → capital markets scaled, **arbitragers wer
 `getBalance()`:
 
 [Consuming a RESTful API with Go.](https://tutorialedge.net/golang/consuming-restful-api-with-go/)
+
+`getBalances()`:
+
+[Pass variable number of arguments to a function in Golang.](https://golangbyexample.com/go-variadic-function/)
