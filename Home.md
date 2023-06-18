@@ -13,7 +13,7 @@ Barter system → specie then fiat → capital markets scaled, **arbitragers wer
 
 💡 MEV refers to maximum value that can be extracted from a block.
 
-##MEV supply chain
+## MEV supply chain
 
 ![image](https://github.com/Amenokal-Labs/mev-mantis/assets/128217762/b863cfde-cd87-4c73-9a5e-111ab1ccdd63)
 
